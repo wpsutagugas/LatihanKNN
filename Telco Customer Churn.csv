@@ -19,6 +19,3 @@
 1,71,1,Fiber optic,Two year,106.7,0,1,0,0,0,1,No
 0,10,1,DSL,Month-to-month,55.2,1,0,0,1,0,0,Yes
 0,21,1,Fiber optic,Month-to-month,90.05,0,1,0,1,0,0,No
-Data Baru,,,,,,,,,,,,
-Gender,Tenure,PhoneService,InternetService,Contract,MonthlyCharges,InternetService_DSL,InternetService_FiberOptic,InternetService_No,Contract_Month-to-month,Contract_OneYear,Contract_TwoYear,Churn
-0,5,1,Fiber optic,Month-to-month,75.5,0,1,0,1,0,0,?
